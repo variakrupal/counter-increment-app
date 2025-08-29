@@ -17,8 +17,8 @@ This project implements a simple counter application using both React Class Comp
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-directory>
+   git clone https://github.com/variakrupal/counter-increment-app.git
+   cd counter-increment-app
    ```
 2. Install dependencies:
    ```bash
